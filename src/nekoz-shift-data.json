@@ -1,0 +1,623 @@
+[
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 93,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "gta5",
+    "name": "GTA V",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 97,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "zelda_botw",
+    "name": "Zelda BotW",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 98,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "cod_mw",
+    "name": "Call of Duty MW",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 83,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "fortnite",
+    "name": "Fortnite",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 81,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "eldenring",
+    "name": "Elden Ring",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 96,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "rdr2",
+    "name": "Red Dead 2",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 97,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk 2077",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 86,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "hades",
+    "name": "Hades",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 93,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "hollow_knight",
+    "name": "Hollow Knight",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 90,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "pokemon_sv",
+    "name": "Pokémon S/V",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 72,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "overwatch2",
+    "name": "Overwatch 2",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 72,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "stardew",
+    "name": "Stardew Valley",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 89,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "among_us",
+    "name": "Among Us",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 85,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "sekiro",
+    "name": "Sekiro",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 90,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "last_of_us",
+    "name": "The Last of Us",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 95,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "mario_odyssey",
+    "name": "Mario Odyssey",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 97,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "fifa23",
+    "name": "FIFA 23",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 70,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "celeste",
+    "name": "Celeste",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 94,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "witcher3",
+    "name": "The Witcher 3",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 93,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "valorant",
+    "name": "Valorant",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 80,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "apex",
+    "name": "Apex Legends",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 89,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "terraria",
+    "name": "Terraria",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 83,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "portal2",
+    "name": "Portal 2",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 95,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "bioshock",
+    "name": "BioShock",
+    "category": "games",
+    "stat": "metacritic",
+    "value": 96,
+    "image": "🎮",
+    "detail": "Note Metacritic"
+  },
+  {
+    "id": "onepiece",
+    "name": "One Piece",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 1100,
+    "image": "⛵",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "naruto",
+    "name": "Naruto Shippuden",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 500,
+    "image": "🍥",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "bleach",
+    "name": "Bleach",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 366,
+    "image": "⚔️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "dragonball",
+    "name": "Dragon Ball Z",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 291,
+    "image": "🐉",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "fairy_tail",
+    "name": "Fairy Tail",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 328,
+    "image": "🧚",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "aot",
+    "name": "Attack on Titan",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 87,
+    "image": "⚔️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "demonslayer",
+    "name": "Demon Slayer",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 55,
+    "image": "🗡️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "jjk",
+    "name": "Jujutsu Kaisen",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 48,
+    "image": "👁️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "mha",
+    "name": "My Hero Academia",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 138,
+    "image": "💪",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "hxh",
+    "name": "Hunter x Hunter",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 148,
+    "image": "🃏",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "fma",
+    "name": "FMA Brotherhood",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 64,
+    "image": "⚗️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "deathnote",
+    "name": "Death Note",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 37,
+    "image": "📓",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "conan",
+    "name": "Détective Conan",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 1150,
+    "image": "🔍",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "pokemon_anime",
+    "name": "Pokémon (anime)",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 1200,
+    "image": "⚡",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "boruto",
+    "name": "Boruto",
+    "category": "anime",
+    "stat": "episodes",
+    "value": 293,
+    "image": "🌪️",
+    "detail": "Nombre d'épisodes"
+  },
+  {
+    "id": "mal_fma",
+    "name": "FMA Brotherhood",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.1,
+    "image": "⚗️",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_steinsgate",
+    "name": "Steins;Gate",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.1,
+    "image": "⏰",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_hxh",
+    "name": "Hunter x Hunter",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.0,
+    "image": "🃏",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_gintama",
+    "name": "Gintama",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.0,
+    "image": "🗡️",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_aot",
+    "name": "Attack on Titan",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.0,
+    "image": "⚔️",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_jjk",
+    "name": "Jujutsu Kaisen",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.6,
+    "image": "👁️",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_demon",
+    "name": "Demon Slayer",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.7,
+    "image": "🗡️",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_onepiece",
+    "name": "One Piece",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.7,
+    "image": "⛵",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_naruto",
+    "name": "Naruto Shippuden",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.2,
+    "image": "🍥",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_deathnote",
+    "name": "Death Note",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.6,
+    "image": "📓",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_mha",
+    "name": "My Hero Academia",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 7.9,
+    "image": "💪",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_vinland",
+    "name": "Vinland Saga",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.7,
+    "image": "🪓",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_bocchi",
+    "name": "Bocchi the Rock",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 8.9,
+    "image": "🎸",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "mal_frieren",
+    "name": "Frieren",
+    "category": "anime",
+    "stat": "mal_score",
+    "value": 9.0,
+    "image": "🧝",
+    "detail": "Note MyAnimeList"
+  },
+  {
+    "id": "sales_mc",
+    "name": "Minecraft",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 238,
+    "image": "⛏️",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_gta5",
+    "name": "GTA V",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 195,
+    "image": "🚗",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_tetris",
+    "name": "Tetris",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 520,
+    "image": "🧱",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_wii",
+    "name": "Wii Sports",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 83,
+    "image": "🎾",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_pokemon",
+    "name": "Pokémon R/B/J",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 32,
+    "image": "⚡",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_mario",
+    "name": "Super Mario Bros",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 58,
+    "image": "🍄",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_fortnite",
+    "name": "Fortnite",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 350,
+    "image": "🎯",
+    "detail": "Joueurs enregistrés (M)"
+  },
+  {
+    "id": "sales_lol",
+    "name": "League of Legends",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 180,
+    "image": "⚔️",
+    "detail": "Joueurs enregistrés (M)"
+  },
+  {
+    "id": "sales_csgo",
+    "name": "CS:GO",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 35,
+    "image": "💣",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_rdr2",
+    "name": "Red Dead 2",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 61,
+    "image": "🤠",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_eldenring",
+    "name": "Elden Ring",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 25,
+    "image": "💍",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_zelda",
+    "name": "Zelda BotW",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 32,
+    "image": "🗡️",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_cyberpunk",
+    "name": "Cyberpunk 2077",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 25,
+    "image": "🤖",
+    "detail": "Copies vendues (M)"
+  },
+  {
+    "id": "sales_fall",
+    "name": "Fall Guys",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 50,
+    "image": "🫘",
+    "detail": "Joueurs (M)"
+  },
+  {
+    "id": "sales_valorant",
+    "name": "Valorant",
+    "category": "games",
+    "stat": "sales_M",
+    "value": 25,
+    "image": "🎯",
+    "detail": "Joueurs actifs (M)"
+  }
+]

@@ -1,0 +1,3386 @@
+[
+  {
+    "word": "AVATAR",
+    "hint": "Représentation visuelle du joueur dans un jeu",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GLITCH",
+    "hint": "Bug visuel ou comportemental inattendu dans un jeu",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LOOT",
+    "hint": "Butin récupéré après avoir vaincu un ennemi",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "NERF",
+    "hint": "Affaiblissement d'un personnage ou d'une arme par patch",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "BOSS",
+    "hint": "Ennemi puissant gardant la fin d'un niveau ou donjon",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SPAWN",
+    "hint": "Point d'apparition initial d'un personnage ou ennemi",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GUILD",
+    "hint": "Organisation regroupant des joueurs autour d'objectifs communs",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MANA",
+    "hint": "Ressource magique nécessaire pour lancer des sorts",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "BUFF",
+    "hint": "Amélioration temporaire des statistiques d'un personnage",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TANK",
+    "hint": "Rôle absorbant les dégâts pour protéger l'équipe",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "QUETES",
+    "hint": "Mission à accomplir pour progresser dans l'histoire",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RAID",
+    "hint": "Incursion en groupe nombreux dans un donjon difficile",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "COMBO",
+    "hint": "Enchaînement de coups successifs infligeant des gros damage",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GRIND",
+    "hint": "Répétition intensive d'actions pour gagner expérience ou ressources",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SKILL",
+    "hint": "Compétence spéciale propre à un personnage ou classe",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "NIVEAU",
+    "hint": "Palier de progression mesurant la puissance d'un personnage",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CHEAT",
+    "hint": "Code ou triche donnant un avantage illégal en jeu",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ARENA",
+    "hint": "Zone de combat délimitée réservée aux affrontements PvP",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ASSASSIN",
+    "hint": "Classe furtive spécialisée dans les coups critiques et l'esquive",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "STEAM",
+    "hint": "Plateforme de distribution de jeux PC développée par Valve",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "NOOB",
+    "hint": "Joueur débutant manquant d'expérience et de maîtrise",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "CARRY",
+    "hint": "Joueur dominant qui porte son équipe à la victoire",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ANIME",
+    "hint": "Œuvre d'animation produite au Japon avec un style distinctif",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MANGA",
+    "hint": "Bande dessinée japonaise lue de droite à gauche",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OTAKU",
+    "hint": "Passionné obsessionnel de culture japonaise manga et anime",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "COSPLAY",
+    "hint": "Art de se déguiser en personnage fictif avec précision",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "NEKO",
+    "hint": "Mot japonais signifiant chat, symbole de la culture kawaii",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "KAIJU",
+    "hint": "Monstre géant de la culture japonaise comme Godzilla",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MECHA",
+    "hint": "Robot géant humanoïde piloté par un être humain",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHONEN",
+    "hint": "Genre de manga ciblant les jeunes garçons avec action et amitié",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ISEKAI",
+    "hint": "Genre où un héros est transporté dans un monde fantastique",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SNIPER",
+    "hint": "Tireur d'élite éliminant les ennemis depuis une longue distance",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HEALER",
+    "hint": "Rôle de soutien spécialisé dans la restauration des points de vie",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HITBOX",
+    "hint": "Zone de collision invisible définissant les impacts sur un personnage",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SANDBOX",
+    "hint": "Mode de jeu libre sans objectif imposé laissant tout créer",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ESPORT",
+    "hint": "Compétition professionnelle de jeux vidéo à l'échelle mondiale",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EMOTE",
+    "hint": "Animation expressive du personnage pour communiquer sans texte",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LOBBY",
+    "hint": "Salle d'attente virtuelle avant le lancement d'une partie",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RANKED",
+    "hint": "Mode compétitif avec classement officiel et paliers à franchir",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CLUTCH",
+    "hint": "Action décisive réalisée sous pression extrême renversant la partie",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FRAG",
+    "hint": "Élimination d'un adversaire dans un jeu de tir à la première personne",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "META",
+    "hint": "Stratégie ou composition optimale dominante dans le jeu actuel",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "GANK",
+    "hint": "Embuscade surprise organisée pour éliminer un adversaire isolé",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TILT",
+    "hint": "État mental négatif dégradant les performances après défaites",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SMURF",
+    "hint": "Joueur expérimenté utilisant un compte secondaire de bas niveau",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "STUN",
+    "hint": "Effet d'état immobilisant brièvement un ennemi pendant le combat",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SHIELD",
+    "hint": "Barrière protectrice absorbant les dégâts avant les points de vie",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CRIT",
+    "hint": "Coup critique infligeant des dégâts multipliés de façon aléatoire",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "MELEE",
+    "hint": "Combat rapproché au corps à corps sans projectile",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KITE",
+    "hint": "Technique consistant à attaquer en reculant pour garder la distance",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "BURST",
+    "hint": "Infliger un maximum de dégâts en un minimum de temps",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "WARD",
+    "hint": "Balises de vision révélant les mouvements ennemis",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "FLANK",
+    "hint": "Manœuvre d'attaque par le côté ou par derrière l'ennemi",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "POKE",
+    "hint": "Harcèlement à distance pour affaiblir sans engager le combat",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "ENGAGE",
+    "hint": "Initier un combat de groupe en plongeant sur l'adversaire",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BUILD",
+    "hint": "Combinaison d'équipements optimisée pour un style de jeu",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RUNE",
+    "hint": "Amélioration passive choisie avant la partie modifiant les stats",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "ELO",
+    "hint": "Système mathématique évaluant le niveau réel d'un joueur",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "FER",
+    "hint": "Rang le plus bas du système de classement compétitif dans LOL",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "GOLD",
+    "hint": "Rang intermédiaire du classement regroupant la majorité des joueurs",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "DIAMANT",
+    "hint": "Rang élevé récompensant les joueurs très compétents",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CHALLENGER",
+    "hint": "Rang d'élite accessible seulement aux meilleurs joueurs",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "WAIFU",
+    "hint": "Personnage féminin fictif auquel un fan s'attache profondément",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KAWAII",
+    "hint": "Concept japonais d'esthétique basée sur la mignonnerie adorable",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SENSEI",
+    "hint": "Maître ou enseignant respecté dans la culture japonaise",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CHAKRA",
+    "hint": "Énergie vitale canalisée par les ninjas dans Naruto",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "JUTSU",
+    "hint": "Technique ninja utilisant le chakra pour des effets variés",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HOKAGE",
+    "hint": "Chef suprême du village caché des feuilles dans Naruto",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "TITAN",
+    "hint": "Géant humanoïde dévastateur qui dévore les humains dans AoT",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ALTER",
+    "hint": "Super-pouvoir unique et personnel dans My Hero Academia",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GACHA",
+    "hint": "Système de tirage aléatoire payant dans les jeux",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FUNKO",
+    "hint": "Figurine vinyle à grosse tête représentant des personnages populaires",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CELESTE",
+    "hint": "Plateformeur extrêmement exigeant sur l'ascension d'une montagne",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SOULSLIKE",
+    "hint": "Genre inspiré de Dark Souls difficile punitif et récompensant la persévérance",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ROGUELIKE",
+    "hint": "Jeu avec mort et niveaux générés aléatoirement à chaque run",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "METROIDVANIA",
+    "hint": "Jeu d'exploration avec zones débloquées grâce aux nouvelles capacités acquises",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MINECRAFT",
+    "hint": "Jeu bac à sable basé sur des blocs pour construire et survivre",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FORTNITE",
+    "hint": "Battle royale populaire mêlant tir et construction de structures",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "TETRIS",
+    "hint": "Puzzle où il faut aligner des blocs tombants pour les éliminer",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OVERWATCH",
+    "hint": "FPS de Blizzard avec des héros aux capacités uniques en équipe",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "VALORANT",
+    "hint": "FPS tactique de Riot Games avec des agents aux pouvoirs spéciaux",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "STARCRAFT",
+    "hint": "STR de Blizzard opposant Terrans Zergs et Protoss dans l'espace",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DIABLO",
+    "hint": "Hack and slash de Blizzard où l'on combat les démons des enfers",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "TERRARIA",
+    "hint": "Jeu de survie et d'exploration 2D avec construction et craft",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "STARDEW",
+    "hint": "Jeu de simulation de ferme pixelisé de ConcernedApe",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HADES",
+    "hint": "Roguelite de Supergiant Games dans les enfers de la mythologie grecque",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CUPHEAD",
+    "hint": "Run and gun au style cartoon des années 30 extrêmement difficile",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "BIOSHOCK",
+    "hint": "FPS narratif se déroulant dans une ville sous-marine dystopique",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PORTAL",
+    "hint": "Puzzle de Valve utilisant un pistolet créant des portails dimensionnels",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HALFLIFE",
+    "hint": "FPS légendaire de Valve avec Gordon Freeman au complexe Black Mesa",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SEKIRO",
+    "hint": "Action de FromSoftware dans le Japon féodal centré sur la parade",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BLOODBORNE",
+    "hint": "Action RPG gothique victorien de FromSoftware dans une ville maudite",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ELDENRING",
+    "hint": "Open world sombre de FromSoftware coécrit avec George R.R. Martin",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DARKSOULS",
+    "hint": "Action RPG punitif de FromSoftware fondateur du genre Souls-like",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "WITCHER",
+    "hint": "RPG de CD Projekt Red suivant le sorceleur Geralt de Riv",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CYBERPUNK",
+    "hint": "RPG futuriste de CD Projekt Red dans la mégalopole Night City",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PERSONA",
+    "hint": "JRPG d'Atlus mêlant vie lycéenne et exploration de donjons psychiques",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "FINALFANTASY",
+    "hint": "Série de JRPG emblématique de Square Enix depuis 1987",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MONSTERHUNTER",
+    "hint": "Série Capcom où l'on chasse des créatures colossales en équipe",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RESIDENTEVIL",
+    "hint": "Saga Capcom de survival horror avec zombies et virus mutants",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DEVILMAYCRY",
+    "hint": "Action stylé de Capcom avec Dante chasseur de démons flamboyant",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TEKKEN",
+    "hint": "Jeu de combat 3D centré sur les rivalités du clan Mishima",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SIFU",
+    "hint": "Jeu de combat kung-fu où le personnage vieillit à chaque mort",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "RETURNAL",
+    "hint": "Roguelite de Housemarque sur une planète hostile en boucle temporelle",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DEATHLOOP",
+    "hint": "FPS de Arkane Studios avec boucle temporelle et assassinats à planifier",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SPELUNKY",
+    "hint": "Roguelike de plateforme avec des grottes générées aléatoirement",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "HOLLOWKNIGHT",
+    "hint": "Metroidvania indé dans un royaume souterrain d'insectes oubliés",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "XENOBLADE",
+    "hint": "JRPG de Monolith Soft se déroulant sur des titans vivants gigantesques",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "KINGDOMHEART",
+    "hint": "RPG Disney et Square Enix mêlant personnages de films et combat",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DRAGONQUEST",
+    "hint": "Série JRPG pionnière de Square Enix avec le héros silencieux",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "STREETFIGHTER",
+    "hint": "Jeu de combat emblématique de Capcom référence du genre depuis 1987",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MORTALKOMBAT",
+    "hint": "Jeu de combat brutal américain célèbre pour ses Fatality sanglantes",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HEARTHSTONE",
+    "hint": "Jeu de cartes numérique de Blizzard dans l'univers de Warcraft",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "WARCRAFT",
+    "hint": "Univers de Blizzard ancêtre de World of Warcraft avec Orcs et Humains",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ZELDA",
+    "hint": "Série d'aventure de Nintendo mettant en scène Link sauvant Hyrule",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MARIO",
+    "hint": "Mascotte de Nintendo plombier moustachu sauvant la Princesse Peach",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SONIC",
+    "hint": "Hérisson bleu ultra-rapide mascotte de Sega depuis 1991",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "METROID",
+    "hint": "Série Nintendo de science-fiction avec la chasseuse de primes Samus",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "KIRBY",
+    "hint": "Personnage rose de Nintendo pouvant avaler et copier les ennemis",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DONKEYKONG",
+    "hint": "Gorille iconique de Nintendo compagnon de Mario depuis 1981",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "STARFOX",
+    "hint": "Série Nintendo de shoot spatial avec le renard Fox McCloud",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SPLATOON",
+    "hint": "Jeu de tir Nintendo où l'on marque du territoire avec de l'encre",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PIKMIN",
+    "hint": "Jeu Nintendo de stratégie avec de petites créatures végétales",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FIREEMBLEM",
+    "hint": "Série Nintendo de stratégie avec permadeath et personnages attachants",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SMASHBROS",
+    "hint": "Jeu de combat Nintendo réunissant des personnages de nombreuses franchises",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ANIMALCROSSING",
+    "hint": "Simulation de vie communautaire paisible de Nintendo sur île déserte",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BAYONETTA",
+    "hint": "Action stylé de PlatinumGames avec une sorcière aux cheveux magiques",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "NIERAUTOMATA",
+    "hint": "Action RPG de PlatinumGames avec une narration expérimentale profonde",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ASTROBOT",
+    "hint": "Plateformeur Sony mettant en valeur les capacités haptiques de la DualSense",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SPIDERMAN",
+    "hint": "Action aventure de Insomniac Games incarnant le héros tisseur de toiles",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HORIZONZERODAWN",
+    "hint": "Open world post-apocalyptique avec des machines en forme d'animaux",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GODOFWAR",
+    "hint": "Action de Sony Santa Monica avec Kratos dieu spartiate en père",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "THELASTOFUS",
+    "hint": "Survival horror de Naughty Dog dans une Amérique post-pandémique",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "UNCHARTED",
+    "hint": "Action aventure de Naughty Dog suivant l'aventurier Nathan Drake",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RATCHET",
+    "hint": "Héros lombax de la série Ratchet & Clank sur PlayStation",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HALO",
+    "hint": "FPS emblématique de Bungie avec le super-soldat Master Chief",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "GEARSOFWAR",
+    "hint": "TPS de Epic Games avec des soldats combattant les Locustes sous terre",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FORZA",
+    "hint": "Série de jeux de course réaliste de Microsoft avec des centaines de voitures",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FABLE",
+    "hint": "RPG britannique de Lionhead avec un héros aux choix moraux impactants",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BANJOKAZOOIE",
+    "hint": "Platformer 3D de Rare sur Nintendo 64 avec un ours et son oiseau",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CONKER",
+    "hint": "Platformer adulte et décalé de Rare avec un écureuil alcoolique",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GOLDENEYE",
+    "hint": "FPS légendaire sur Nintendo 64 adapté du film James Bond",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PERFECTDARK",
+    "hint": "FPS de Rare sur Nintendo 64 successeur spirituel de GoldenEye",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DOOM",
+    "hint": "FPS fondateur du genre avec le Slayer combattant les démons sur Mars",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "QUAKE",
+    "hint": "FPS de id Software fondateur de l'esport avec des arènes frénétiques",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "WOLFENSTEIN",
+    "hint": "FPS historique de id Software combat des nazis et des surnaturels",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PREY",
+    "hint": "FPS immersif de Arkane Studios sur une station spatiale envahie d'aliens",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "DISHONORED",
+    "hint": "Action furtif de Arkane Studios avec des pouvoirs surnaturels dans une ville steampunk",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "OUTERWILDS",
+    "hint": "Jeu d'exploration spatiale avec boucle temporelle de 22 minutes",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DIVINITY",
+    "hint": "RPG tactique de Larian Studios avec coopération et liberté totale",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "BALDURSGATE",
+    "hint": "RPG de Larian Studios adapté de Donjons et Dragons très fidèlement",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PILLARSOFETERNITY",
+    "hint": "RPG de Obsidian Entertainment inspiré des grands RPG des années 90",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TYRANNY",
+    "hint": "RPG de Obsidian où l'on joue dans le camp du mal victorieux",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "FALLOUT",
+    "hint": "RPG post-apocalyptique de Bethesda dans une Amérique des années 50",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SKYRIM",
+    "hint": "RPG en monde ouvert de Bethesda où l'on incarne un Dovahkiin",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OBLIVION",
+    "hint": "RPG de Bethesda dans la province d'Cyrodiil avec une crise oblivionesque",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DEADCELLS",
+    "hint": "Roguelite Metroidvania français avec un combat fluide et précis",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HOLLOWKNIGHT",
+    "hint": "Souls-like en 2D avec une atmosphère sombre et une difficulté élevée",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FACTORIO",
+    "hint": "Jeu de gestion industrielle avec automatisation et défense contre aliens",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SATISFACTORY",
+    "hint": "Jeu de construction de fabrique en 3D première personne très satisfaisant",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SUBNAUTICA",
+    "hint": "Jeu de survie sous-marin sur une planète océanique extraterrestre",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "NOMANSKY",
+    "hint": "Jeu d'exploration spatiale avec des milliards de planètes procédurales",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "STARBOUND",
+    "hint": "Jeu de survie 2D spatial avec exploration de planètes et civilisations",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "VALHEIM",
+    "hint": "Survie viking avec crafting et boss issus de la mythologie nordique",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CONANEXIL",
+    "hint": "Survie brutal dans un monde barbare avec construction et servitude",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ARKSURVIVALEVOLVED",
+    "hint": "Survie avec dinosaures apprivoisables sur des îles mystérieuses",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RUST",
+    "hint": "Survie multijoueur brutal avec construction et trahison entre joueurs",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "DAYZ",
+    "hint": "Survie post-apocalyptique zombie avec interactions entre joueurs imprévisibles",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "PUBG",
+    "hint": "Battle royale réaliste fondateur du genre avec des cercles qui rétrécissent",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "WARZONE",
+    "hint": "Battle royale free-to-play de Call of Duty avec Verdansk",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "APEX",
+    "hint": "Battle royale de Respawn avec des légendes aux capacités uniques",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TITANFALL",
+    "hint": "FPS de Respawn Entertainment avec des titans mécaniques pilotables",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CALLOFDUTY",
+    "hint": "Série de FPS militaire annuelle parmi les plus vendues au monde",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BATTLEFIELD",
+    "hint": "FPS multijoueur de DICE avec des véhicules et des destructions massives",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RAINBOWSIX",
+    "hint": "FPS tactique de Ubisoft avec destruction des environnements et opérateurs",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "COUNTERSTRIKE",
+    "hint": "FPS tactique de Valve compétitif fondateur de l'esport FPS",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TEAMFORTRESS",
+    "hint": "FPS de classe de Valve avec humour et personnalités distinctes",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "VERSUS",
+    "hint": "Mode compétitif de Left 4 Dead où des joueurs incarnent les infectés",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BACKFOURBLOOD",
+    "hint": "FPS coopératif contre zombies successeur spirituel de Left 4 Dead",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PHASMOPHOBIA",
+    "hint": "Jeu de chasse aux fantômes coopératif avec détecteurs d'esprits",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "AMONGUS",
+    "hint": "Jeu de déduction sociale avec des imposteurs sur un vaisseau spatial",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ROCKETLEAGUE",
+    "hint": "Football avec des voitures boostées dans des arènes fermées",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CHESS",
+    "hint": "Jeu de stratégie ancestral à deux joueurs sur un plateau de 64 cases",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GWENT",
+    "hint": "Jeu de cartes stratégique extrait de l'univers The Witcher",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RUNETERRA",
+    "hint": "Jeu de cartes de Riot Games dans l'univers de League of Legends",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DOTA",
+    "hint": "MOBA de Valve avec des héros complexes et une courbe d'apprentissage abrupte",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "LOL",
+    "hint": "MOBA de Riot Games le plus joué au monde avec des champions variés",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SMITE",
+    "hint": "MOBA de Hi-Rez Studios avec des dieux mythologiques en vue à la troisième personne",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "PALADINS",
+    "hint": "Jeu de tir de classe en équipe de Hi-Rez Games avec des montures",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "WARFRAME",
+    "hint": "TPS gratuit de Digital Extremes avec des ninjas spatiaux en armures",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DESTINY",
+    "hint": "FPS MMO de Bungie avec des gardiens combattant dans un univers sci-fi",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "THEDIVISION",
+    "hint": "TPS MMO de Ubisoft dans une New York post-pandémie en zone de guerre",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "NINTENDO",
+    "hint": "Fabricant japonais créateur de Mario Zelda Pokémon et la Switch",
+    "category": "console",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PLAYSTATION",
+    "hint": "Première console de Sony sortie en 1994 révolutionnant le jeu 3D",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "XBOX",
+    "hint": "Console de Microsoft entrée dans le marché en 2001 face à Sony",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SEGA",
+    "hint": "Éditeur japonais créateur de Sonic retiré du marché des consoles en 2001",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "ATARI",
+    "hint": "Pionnier américain du jeu vidéo créateur de Pong dans les années 70",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SWITCH",
+    "hint": "Console hybride portable et salon de Nintendo sortie en 2017",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DREAMCAST",
+    "hint": "Dernière console de Sega sortie en 1998 en avance sur son temps",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GAMEBOY",
+    "hint": "Console portable Nintendo sortie en 1989 avec Tetris et Pokémon",
+    "category": "console",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "GAMECUBE",
+    "hint": "Console cubique de Nintendo sortie en 2001 avec une poignée de transport",
+    "category": "console",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SATURN",
+    "hint": "Console Sega sortie en 1994 au Japon concurrente de la PlayStation",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "WII",
+    "hint": "Console Nintendo révolutionnaire avec détection de mouvements sortie en 2006",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "WIIU",
+    "hint": "Console Nintendo avec gamepad tactile mal comprise sortie en 2012",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "GAMEADVANCE",
+    "hint": "Console portable Nintendo sortie en 2001 avec un écran plus large",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DS",
+    "hint": "Console portable Nintendo à double écran dont l'un tactile depuis 2004",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "PORTABLE",
+    "hint": "Console Nintendo transportable à double écran tactile depuis 2011",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "PSP",
+    "hint": "Console portable Sony avec disques UMD sortie en 2004 très populaire",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "PSVITA",
+    "hint": "Console portable Sony haut de gamme avec écran OLED sortie en 2011",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "STEAMDECK",
+    "hint": "Console portable PC de Valve permettant de jouer à ses jeux Steam partout",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GAMEPASS",
+    "hint": "Abonnement Microsoft donnant accès à des centaines de jeux Xbox et PC",
+    "category": "console",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PSPLUS",
+    "hint": "Abonnement Sony donnant des jeux gratuits et le jeu en ligne",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EARLYACCESS",
+    "hint": "Système de jeu domestique parmi les premiers du marché grand public",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "POKEMON",
+    "hint": "RPG où l'on capture des créatures pour les faire combattre et les entraîner",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "BULBIZARRE",
+    "hint": "Starter Plante de la première génération avec un bulbe sur le dos",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SALAMECHE",
+    "hint": "Starter Feu de la première génération avec une flamme au bout de la queue",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CARAPUCE",
+    "hint": "Starter Eau de la première génération en forme de petite tortue bleue",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PIKACHU",
+    "hint": "Mascotte électrique de Pokémon compagnon d'Ash dans l'anime",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MEWTWO",
+    "hint": "Pokémon légendaire créé en laboratoire par clonage de l'ADN de Mew",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DRACAUFEU",
+    "hint": "Évolution finale de Salamèche dragon de feu emblématique de la gen 1",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "EVOLI",
+    "hint": "Pokémon capable d'évoluer en huit formes différentes selon les conditions",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RONFLEX",
+    "hint": "Pokémon connu pour s'endormir sur les routes bloquant le passage",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MAGICARPE",
+    "hint": "Pokémon faible et inutile évoluant en l'imposant Léviator",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "LEVIATOR",
+    "hint": "Pokémon dragon aquatique puissant issu de l'évolution de d'un poisson",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LUCARIO",
+    "hint": "Pokémon Aura de type Combat et Acier maîtrisant l'énergie vitale",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "GARDEVOIR",
+    "hint": "Pokémon Psy et Fée humanoïde protégeant son dresseur à tout prix",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ECTOPLASMA",
+    "hint": "Pokémon fantôme violet avec un grand sourire maléfique en gen 1",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SULFURA",
+    "hint": "Oiseau légendaire de type Feu et Vol de la première génération",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ARTIKODIN",
+    "hint": "Oiseau légendaire de type Glace et Vol de la première génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ELECTHOR",
+    "hint": "Oiseau légendaire de type Électrik et Vol de la première génération",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "RAYQUAZA",
+    "hint": "Dragon légendaire gardien du ciel de la troisième génération",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DARKRAI",
+    "hint": "Pokémon mythique des cauchemars de type Ténèbres",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ARCEUS",
+    "hint": "Pokémon créateur de l'univers considéré comme le dieu des Pokémon",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "METAMORPHE",
+    "hint": "Pokémon rose capable de se transformer en copie parfaite d'un autre",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RONFLEX",
+    "hint": "Pokémon géant qui dort sur les routes en anglais équivalent de Ronflex",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LUGIA",
+    "hint": "Gardien des mers légendaire de type Psy et Vol de gen 2",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OHOH",
+    "hint": "Pokémon légendaire de type Vol gardien du ciel dans gen 2",
+    "category": "pokemon",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SUICUNE",
+    "hint": "Pokémon légendaire de type Eau incarnant le vent du nord pur",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ENTEI",
+    "hint": "Pokémon légendaire de type Feu incarnant l'éruption des volcans",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RAIKOU",
+    "hint": "Pokémon légendaire de type Électrik incarnant la foudre des tempêtes",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CELEBI",
+    "hint": "Pokémon mythique Psy et Plante voyageant dans le temps",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "JIRACHI",
+    "hint": "Pokémon mythique exauçant les vœux dormant mille ans entre chaque éveil",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DEOXYS",
+    "hint": "Pokémon mythique alien de type Psy ayant quatre formes différentes",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LATIOS",
+    "hint": "Dragon légendaire bleu de type Dragon et Psy de gen 3",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KYOGRE",
+    "hint": "Pokémon légendaire de l'océan de type Eau en gen 3",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GROUDON",
+    "hint": "Pokémon légendaire des continents de type Sol en gen 3",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DIALGA",
+    "hint": "Pokémon légendaire contrôlant le temps de type Dragon et Acier gen 4",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "PALKIA",
+    "hint": "Pokémon légendaire contrôlant l'espace de type Dragon et Eau gen 4",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GIRATINA",
+    "hint": "Pokémon légendaire de la distorsion banni dans un monde alternatif gen 4",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "RESHIRAM",
+    "hint": "Dragon légendaire du Yang de type Dragon et Feu de gen 5",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ZEKROM",
+    "hint": "Dragon légendaire du Yin de type Dragon et Électrik de gen 5",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "XERNEAS",
+    "hint": "Pokémon légendaire de type Fée donnant la vie dans gen 6",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "YVELTAL",
+    "hint": "Pokémon légendaire de type Ténèbres et Vol absorbant la vie gen 6",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SOLGALEO",
+    "hint": "Pokémon légendaire de type Psy et Acier symbolisant le soleil gen 7",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LUNALA",
+    "hint": "Pokémon légendaire de type Psy et Spectre symbolisant la lune gen 7",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ZACIAN",
+    "hint": "Pokémon légendaire de type Fée tenant une épée gen 8",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ZAMAZENTA",
+    "hint": "Pokémon légendaire de type Combat avec un bouclier intégré gen 8",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "KORAIDON",
+    "hint": "Pokémon légendaire de type Combat et Dragon du passé en gen 9",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MIRAIDON",
+    "hint": "Pokémon légendaire de type Électrik et Dragon du futur en gen 9",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "POKEDEX",
+    "hint": "Encyclopédie numérique recensant toutes les espèces de Pokémon connues",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "POKEBALL",
+    "hint": "Sphère rouge et blanche utilisée pour capturer les Pokémon sauvages",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MASTERBALL",
+    "hint": "Pokéball légendaire garantissant la capture à 100% sans conditions",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SHINY",
+    "hint": "Variante de couleur ultra-rare d'un Pokémon avec une probabilité de 1 sur 4096",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DRESSEUR",
+    "hint": "Humain qui capture entraîne et fait combattre des Pokémon",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CHROMATIQUE",
+    "hint": "Terme français désignant un Pokémon shiny à la couleur alternative rare",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TEAMROCKET",
+    "hint": "Organisation criminelle cherchant à s'emparer des Pokémon rares",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GOKU",
+    "hint": "Guerrier Saiyan aux cheveux hérissés héros de Dragon Ball Z",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "NARUTO",
+    "hint": "Ninja blond portant le renard à neuf queues scellé en lui",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LUFFY",
+    "hint": "Pirate au corps de caoutchouc rêvant de devenir Roi des Pirates",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ICHIGO",
+    "hint": "Lycéen devenu Shinigami aux cheveux orange dans Bleach",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EDWARD",
+    "hint": "Alchimiste d'acier en quête de la Pierre Philosophale dans FMA",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SAITAMA",
+    "hint": "Super-héros chauve qui bat tous ses adversaires en un seul coup",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LIVAI",
+    "hint": "Caporal chef du bataillon d'éxploration considéré comme le plus fort dans AoT",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SENKU",
+    "hint": "Génie scientifique reconstruisant la civilisation dans Dr Stone",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "TANJIRO",
+    "hint": "Chasseur de démons à la boucle d'oreille fleurie dans Demon Slayer",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ZENITSU",
+    "hint": "Combattant peureux utilisant la foudre uniquement lorsqu'il dort",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DEKU",
+    "hint": "Héros porteur du One For All",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "BAKUGO",
+    "hint": "Rival explosif et agressif de Deku dans mha",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHOTO",
+    "hint": "Fils d'Endeavor aux pouvoirs mi-feu mi-glace",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "NEZUKO",
+    "hint": "Sœur transformée en démon voyageant dans une caisse en bois",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MIKASA",
+    "hint": "Guerrière d'élite portant une echarpe rouge combattant des titans",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EREN",
+    "hint": "Jeune homme porteur du Titan Assaillant dans L'Attaque des Titans",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "ARMIN",
+    "hint": "Stratège brillant à la chevelure blonde porteur du titan colossal",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "NATSU",
+    "hint": "Mage du Feu élever par un dragon",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ERZA",
+    "hint": "Mage en Armure aux cheveux écarlate",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "KILLUA",
+    "hint": "Jeune assassin issu du clan Zoldyck",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GON",
+    "hint": "Jeune garçon cherchant son père dans Hunter x Hunter",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "KURAPIKA",
+    "hint": "Dernier survivant du clan Kuruta aux yeux écarlates dans HxH",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LEOLIO",
+    "hint": "Aspirant médecin fougueux compagnon de Gon dans Hunter x Hunter",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HISOKA",
+    "hint": "Magicien clown imprévisible et sadique dans Hunter x Hunter",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RYUK",
+    "hint": "Shinigami curieux ayant laissé tomber son Death Note dans le monde humain",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "LIGHT",
+    "hint": "Étudiant brillant utilisant le Death Note pour créer un monde sans crime",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LAWLIET",
+    "hint": "Détective mystérieux assis bizarrement traquant Kira dans Death Note",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "VEGETA",
+    "hint": "Prince des Saiyans au caractère orgueilleux",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "PICCOLO",
+    "hint": "Namékien ancien antagoniste devenu mentor de Gohan",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "FREEZER",
+    "hint": "Seigneur de l'espace tyrannique ennemi le plus célèbre de sa license",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CELL",
+    "hint": "Androïde biologique parfait composé d'ADN de plusieurs guerriers",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "BUU",
+    "hint": "Créature magique aux multiples formes dernier grand ennemi de DBZ",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SASUKE",
+    "hint": "Dernier survivant du clan Uchiha aux yeux Sharingan",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ITACHI",
+    "hint": "Personnage a l'origine de l'éradication de son clan",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KAKASHI",
+    "hint": "Sensei masqué de l'équipe 7 copieur de jutsu aux mille techniques",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "JIRAIYA",
+    "hint": "Ninja légendaire grenouille et écrivain de romans",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "TSUNADE",
+    "hint": "Cinquième Hokage guérisseuse légendaire avec une force monstrueuse",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "OROCHIMARU",
+    "hint": "Ninja serpent cherchant à maîtriser tous les jutsu existants",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MADARA",
+    "hint": "Légendaire ninja antagoniste majeur de la 4ème Grande Guerre",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ZORO",
+    "hint": "Sabreur n'ayant aucun sens de l'orientation",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "NAMI",
+    "hint": "Navigatrice et voleuse spécialiste météo ",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SANJI",
+    "hint": "Cuisinier combattant aux jambes de feu et chasseur de femmes",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "USOPP",
+    "hint": "Tireur d'élite menteur compulsif qui rêve d'être un grand guerrier",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CHOPPER",
+    "hint": "Renne médecin mangeur du fruit de l'humain",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ROBIN",
+    "hint": "Archéologue mystérieuse ayant mangé le Fruit Hana Hana no mi",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FRANKY",
+    "hint": "Charpentier cyborg buveur de cola constructeur du Thousand Sunny",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BROOK",
+    "hint": "Musicien squelette ressuscité par le Fruit du Yomi Yomi no mi",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHANKS",
+    "hint": "Empereurs aux cheveux rouges ayant inspiré Luffy à devenir pirate",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BARBEBLANCHE",
+    "hint": "Homem le plus fort du monde, père de nombreux pirates",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ACE",
+    "hint": "Frère de Luffy porteur du Mera Mera no mi se faisant surnommé aux Poings Ardents",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "JINBE",
+    "hint": "Homme-poisson chevalier des mers dernier membre de l'équipage de Luffy",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "AIZEN",
+    "hint": "Ancien capitaine au sourire froid et aux pouvoirs d'illusion",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RUKIA",
+    "hint": "Petite Shinigami aux cheveux noirs qui transmit ses pouvoirs à Ichigo",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ORIHIME",
+    "hint": "Étudiante aux pouvoirs de rejet liée à Ichigo dans Bleach",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "RENJI",
+    "hint": "Lieutenant aux tatouages et au zanpakuto serpent",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KENPACHI",
+    "hint": "Capitaine brutal de la 11ème division adorant le combat dans Bleach",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "BYAKUYA",
+    "hint": "Capitaine aristocratique aux pétales de sakura mortels dans Bleach",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ALPHONSE",
+    "hint": "Frère cadet dont l'âme est liée à une armure de métal",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MUSTANG",
+    "hint": "Colonel alchimiste du feu ambitieux voulant devenir Führer dans FMA",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "WINRY",
+    "hint": "Mécanicienne spécialiste des auto-mails amie d'enfance d'Edward",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SCAR",
+    "hint": "Alchimiste destructeur Ishvalan vengeur aux tatouages sur les bras",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "WRATH",
+    "hint": "Homonculus représentant la colère",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ALLMIGHT",
+    "hint": "Symbole de la paix numéro un des héros au sourire inébranlable",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ENDEAVOR",
+    "hint": "Numéro deux des héros père de shoto au feu ardent obsessionnel",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "HAWKS",
+    "hint": "Héros aux ailes d'aigle agent double dans MHA",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHIGARAKI",
+    "hint": "Leader de la Ligue des Vilains héritier d'All For One",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "OVERHAUL",
+    "hint": "vilain ayant kidnapper une jeune fille au pouvoir mysterieux dans mha",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "KIRISHIMA",
+    "hint": "Héros a l'alter de dureté meilleur ami de Bakugo à l'académie",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MOMO",
+    "hint": "Héroïne capable de créer n'importe quel objet inorganique ",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TENYA",
+    "hint": "Délégué de classe aux moteurs dans les jambes",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OCHACO",
+    "hint": "Héroïne a l'alter de gravité zéro",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHINIGAMI",
+    "hint": "Dieu de la mort récoltant les âmes dans la mythologie japonaise et Bleach",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ZANPAKUTO",
+    "hint": "Épée d'âme unique à chaque Shinigami ayant sa propre forme et personnalité",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BANKAI",
+    "hint": "Libération finale d'un zanpakuto décuplant la puissance d'un Shinigami",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHIKAI",
+    "hint": "Première libération du zanpakuto débloquant ses capacités initiales",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ARRANCAR",
+    "hint": "Hollow ayant retiré son masque pour acquérir des pouvoirs Shinigami",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "QUINCY",
+    "hint": "Race humaine capable de manipuler le reishi pour combattre les Hollow",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HAKI",
+    "hint": "Énergie spirituelle surpassant les Fruits du Démon dans One Piece",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "AKATSUKI",
+    "hint": "Organisation de ninjas renégats aux longues robes noires dans Naruto",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SHARINGAN",
+    "hint": "Œil héréditaire du clan Uchiha capable de copier les jutsu ennemis",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RASENGAN",
+    "hint": "Technique de boule de chakra rotative créée par le Quatrième Hokage",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CHIDORI",
+    "hint": "Technique de foudre concentrée dans la main créée par Kakashi",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SUSANO",
+    "hint": "Armure géante humanoïde invoquée par les utilisateurs du Mangekyou",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KYUBI",
+    "hint": "Renard à neuf queues scellé dans Naruto l'un des neuf Bijuu",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BIJUU",
+    "hint": "Créatures à queues multiples de chakra pur dans le monde de Naruto",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HOMONCULUS",
+    "hint": "Être artificiel créé par alchimie représentant un péché capital",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TRANSMUTATION",
+    "hint": "Transformer la matière via l'alchimie en respectant l'équivalence",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "AMESTRIS",
+    "hint": "Nation militarisée où se déroule l'histoire de Fullmetal Alchemist",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PLAYSTATIONDEUX",
+    "hint": "Console la plus vendue de l'histoire avec 155 millions d'unités",
+    "category": "console",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "NES",
+    "hint": "Console Nintendo 64 bits utilisant des cartouches sortie en 1996",
+    "category": "console",
+    "difficulty": "facile"
+  },
+  {
+    "word": "RESPAWN",
+    "hint": "Réapparition d'un personnage ou ennemi après sa mort en jeu",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CRAFT",
+    "hint": "Fabrication d'objets en combinant des ressources récoltées",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FARM",
+    "hint": "Collecte répétée de ressources ou kills pour progresser",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "STEALTH",
+    "hint": "Approche furtive évitant la détection pour éliminer sans alerte",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "OPENWORLD",
+    "hint": "Environnement de jeu vaste explorable librement sans restriction linéaire",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CUTSCENE",
+    "hint": "Séquence cinématique non jouable faisant avancer la narration",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DIALOGUE",
+    "hint": "Échange textuel ou vocal entre joueur et personnages du jeu",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LORE",
+    "hint": "Histoire et univers narratif détaillé d'un jeu ou franchise",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "GODMODE",
+    "hint": "Mode invincible rendant le joueur immunisé à toute forme de dégâts",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CONSOLE",
+    "hint": "Interface de commande textuelle dans un jeu pour exécuter des scripts",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MOD",
+    "hint": "Modification d'un jeu par la communauté ajoutant ou changeant du contenu",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TEXTURE",
+    "hint": "Image appliquée sur la surface d'un modèle 3D pour lui donner apparence",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "RAYTRACING",
+    "hint": "Technique de rendu simulant le trajet physique des rayons lumineux",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DLSS",
+    "hint": "Technologie Nvidia upscalant les images avec intelligence artificielle",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "VSYNC",
+    "hint": "Synchronisation de la fréquence d'affichage avec celle du moniteur",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "INPUT",
+    "hint": "Commande envoyée par le joueur via clavier souris ou manette",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LATENCE",
+    "hint": "Délai entre une action du joueur et sa manifestation à l'écran",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ROLLBACK",
+    "hint": "Technique de netcode prédisant les entrées pour fluidifier le jeu en ligne",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "REGION",
+    "hint": "Zone géographique de serveurs de jeu minimisant la latence réseau",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CROSSPLAY",
+    "hint": "Possibilité de jouer ensemble sur des plateformes différentes",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CROSSSAVE",
+    "hint": "Synchronisation des sauvegardes entre plusieurs plateformes de jeu",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BATTLEPASS",
+    "hint": "Passe saisonnier proposant des récompenses débloquées par progression",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SEASON",
+    "hint": "Période temporaire apportant nouveau contenu thématique dans un jeu",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "TWITCH",
+    "hint": "Plateforme de streaming de jeux vidéo en direct rachetée par Amazon",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "YOUTUBE",
+    "hint": "Plateforme hébergeant des millions de vidéos",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DISCORD",
+    "hint": "Application de communication vocale et textuelle populaire chez les gamers",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "GLITCHLESS",
+    "hint": "Catégorie de speedrun interdisant l'exploitation de bugs et glitchs",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ANYPERCENT",
+    "hint": "Catégorie de speedrun autorisant tous pourcentages et toutes astuces",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "EXPLOIT",
+    "hint": "Technique tirant avantage d'un bug ou mécanisme non prévu",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SAVE",
+    "hint": "Fichier stockant la progression et l'état actuel d'une partie",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "CHECKPOINT",
+    "hint": "Point de sauvegarde automatique à partir duquel vous réaparraiser",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "STAMINA",
+    "hint": "Ressource gérant les actions physiques comme les roulades et sprints",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "POSTURE",
+    "hint": "Barre de garde dans Sekiro se brisant pour ouvrir la mise à mort",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PARRY",
+    "hint": "Parade parfaitement timée contrant une attaque et ouvrant une riposte",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DODGE",
+    "hint": "Esquive rapide évitant une attaque souvent avec invincibilité brève",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RECOVERY",
+    "hint": "Phase de vulnérabilité suivant une attaque ou action en combat",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PUNISH",
+    "hint": "Exploiter la fenêtre de vulnérabilité d'un ennemi après son action",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MIXUP",
+    "hint": "Mélange d'options imprévisibles forçant l'adversaire à deviner",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SUPER",
+    "hint": "attaque puissante consommant une barre spéciale en jeu de combat",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CHIPDAMAGE",
+    "hint": "Dégâts minimum reçus en bloquant une attaque en jeu de combat",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CROSS",
+    "hint": "Attaque sautée passant derrière l'adversaire changeant le côté de garde",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ZONING",
+    "hint": "Contrôle de l'espace de jeu empêchant l'approche adverse à distance",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "RUSHDOWN",
+    "hint": "Style de jeu agressif cherchant constamment la proximité et la pression",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PERFECT",
+    "hint": "Victoire sans prendre le moindre dégât lors d'un combat",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "FATALITY",
+    "hint": "Finisher brutal et spectaculaire dans la série Mortal Kombat",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SUPER",
+    "hint": "Attaque spéciale puissante consommant la super barre de combat",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CANCEL",
+    "hint": "Interrompre l'animation d'un coup pour enchaîner un autre plus rapidement",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "CONFIRM",
+    "hint": "Valider qu'un combo a touché avant de continuer l'enchaînement",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "OVERHEAD",
+    "hint": "Attaque haute devant obligatoirement être bloquée en position haute",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SPACING",
+    "hint": "Gestion précise de la distance entre les deux combattants",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ABSOL",
+    "hint": "Pokémon présage Ténèbres apparaissant avant les catastrophes naturelles",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "METALOSSE",
+    "hint": "Pseudo-légendaire Acier et Psy troisiéme très puissant",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TYRANOCIF",
+    "hint": "Pseudo-légendaire Roche et Ténèbres de la deuxième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DRACOLOSSE",
+    "hint": "Pseudo-légendaire Dragon et Vol de la première génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DRATTAK",
+    "hint": "Pseudo-légendaire Dragon et Vol de la troisième génération",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "CARCHACROK",
+    "hint": "Pseudo-légendaire Dragon et Sol de la quatrième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TRIOXHYDRE",
+    "hint": "Pseudo-légendaire Ténèbres et Dragon de la cinquième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MUPLODOCUS",
+    "hint": "Pseudo-légendaire Dragon de la sixième génération très affectueux",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "LANSSORIEN",
+    "hint": "Pseudo-légendaire Dragon et Spectre de la huitième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GLAIVADO",
+    "hint": "Pseudo-légendaire Dragon et Glace de la neuvième génération",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ALAKAZAM",
+    "hint": "Pokémon Psy emblématique de gen 1 portant des cuillères tordues",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MACKOGNEUR",
+    "hint": "Pokémon Combat à quatre bras extrêmement musclé de gen 1",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GROLEM",
+    "hint": "Pokémon Roche et Sol ressemblant à un rocher roulant de gen 1",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ARCANIN",
+    "hint": "Pokémon Feu ressemblant à un grand chien légendaire de gen 1",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "LOKHLASS",
+    "hint": "Pokémon Eau et Glace ressemblant au monstre du Loch Ness de gen 1",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "AQUALI",
+    "hint": "Évolution d'Évoli de type Eau connue pour ses capacités défensives",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "VOLTALI",
+    "hint": "Évolution d'Évoli de type Électrik connue pour sa vitesse élevée",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PYROLI",
+    "hint": "Évolution d'Évoli de type Feu la première disponible en gen 1",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MENTALI",
+    "hint": "Évolution d'Évoli de type Psy obtenue par amitié en journée",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "NOCTALI",
+    "hint": "Évolution d'Évoli de type Ténèbres obtenue par amitié la nuit",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "PHYLLALI",
+    "hint": "Évolution d'Évoli de type Plante obtenue près d'une Pierre Feuille",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "GIVRALI",
+    "hint": "Évolution d'Évoli de type Glace obtenue près d'un rocher gelé",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "NYMPHALI",
+    "hint": "Évolution d'Évoli de type Fée avec des rubans liés à l'affection",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "TOGEKISS",
+    "hint": "Pokémon Fée et Vol évolution finale de Togepi symbole de bonheur",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DRACOMETEORE",
+    "hint": "Attaque Dragon très puissante baissant l'Attaque Spéciale après usage",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SURF",
+    "hint": "Attaque Eau puissante aussi utilisée pour traverser les étendues d'eau",
+    "category": "pokemon",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SEISME",
+    "hint": "Attaque Sol puissante touchant tous les Pokémon au sol",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "PSYKO",
+    "hint": "Attaque Psy emblématique réduisant la Défense Spéciale de la cible",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DRACOQUEUE",
+    "hint": "Attaque Dragon physique la plus puissante du type infligeant des dégâts massifs",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "TONNERRE",
+    "hint": "Attaque Électrik puissante avec chance de paralysie",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "BLIZZARD",
+    "hint": "Attaque Glace puissante avec chance de gel touchant aussi par temps de grêle",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ULTRALASER",
+    "hint": "Attaque Normale très puissante nécessitant un tour de rechargement",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "AMPHINOBI",
+    "hint": "Starter Eau final de la sixième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DONPHAN",
+    "hint": "Pokémon Sol ressemblant à un éléphant blindé de gen 2",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SCARHINO",
+    "hint": "Pokémon Combat et Insecte pouvant Méga-évoluer de gen 2",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "HYDRAGON",
+    "hint": "Pokémon fossile reconstruit Eau et Dragon mi-poisson mi-crocodile",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SCOLOCENDRE",
+    "hint": "Pokémon Feu et Insecte géant ressemblant à un mille-pattes enflammé",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GRIMALIN",
+    "hint": "Pokémon Ténèbres et Fée espiègle voleur de bonheur de gen 8",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MORPEKO",
+    "hint": "Pokémon mascotte de gen 8 changeant de forme selon sa faim",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "EISCUE",
+    "hint": "Pokémon Glace en forme de pingouin à tête de glaçon de gen 8",
+    "category": "pokemon",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BEKAGLACON",
+    "hint": "Pokémon Électrik et Poison musicien rockeur de gen 8",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SHIFOURS",
+    "hint": "Pokémon légendaire Combat et ténébre maîtrisant un style de frappe unique",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SYLVEROY",
+    "hint": "Pokémon légendaire Psy et Plante roi de gen 8 lié à ses montures",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "POUSSACHA",
+    "hint": "Starter Plante en forme de petit chat de la neuvième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CHOCHODILE",
+    "hint": "Starter Feu en forme de crocodile rouge de la neuvième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "COIFFETON",
+    "hint": "Starter Eau en forme de canard élégant de la neuvième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GOURMELET",
+    "hint": "Pokémon Normal en forme de cochon de la neuvième génération",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "POHMARMOTTE",
+    "hint": "Pokémon Électrik et Combat évolution de Pohmotte de gen 9",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FLAMIGATOR",
+    "hint": "Starter Feu et Spectre final ressemblant à un crocodile fantôme",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MIASCARADE",
+    "hint": "Starter Plante et Ténèbres final ressemblant à un magicien-chat",
+    "category": "pokemon",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "PALMAVAL",
+    "hint": "Starter Eau et Combat final ressemblant à un danseur de carnaval",
+    "category": "pokemon",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MONONOKE",
+    "hint": "Film d'animation Ghibli sur le conflit entre humains et dieux de la forêt",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MAPPA",
+    "hint": "Studio d'animation japonais adaptant AoT et Jujutsu Kaisen",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "UFOTABLE",
+    "hint": "Studio d'animation japonais connu pour ses adaptations de Fate et Demon Slayer",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "JUJUTSUKAISEN",
+    "hint": "Manga de sorciers exorcismes et malédictions de Gege Akutami",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CHAINSAWMAN",
+    "hint": "Manga de Tatsuki Fujimoto avec Denji fusionné avec un démon tronçonneuse",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SPYXFAMILY",
+    "hint": "Manga comédie sur une famille d'espions et de télépathe de Tatsuya Endo",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BLACKCLOVER",
+    "hint": "Manga de magie et d'ambition avec un sans magie dans un monde de mages",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "VINLANDSAGA",
+    "hint": "Manga historique viking de Makoto Yukimura sur un personnage en quête de paix",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BERSERK",
+    "hint": "Manga dark fantasy de Kentaro Miura suivant Guts le guerrier à la grande épée",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SLAMDUNK",
+    "hint": "Manga de basketball de Takehiko Inoue sur Hanamichi Sakuragi",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "HAIKYU",
+    "hint": "Manga de volleyball de Haruichi Furudate sur Hinata Shoyo",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KUROKO",
+    "hint": "Manga de basketball sur la génération des miracles et leur ombre",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "IPPO",
+    "hint": "Manga de boxe de George Morikawa sur un boxeur devenant champion",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TENSURA",
+    "hint": "Isekai sur un salaryman réincarné en slime devenant seigneur de monstres",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "OVERLORD",
+    "hint": "Isekai sur un joueur coincé dans un jeu MMORPG incarnant un sorcier squelette",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "KONOSUBA",
+    "hint": "Isekai parodique sur Kazuma et sa guilde incompétente dans un autre monde",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "REZERO",
+    "hint": "Isekai sombre sur un personnage qui revit sa mort encore et encore sans explication",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SAO",
+    "hint": "Isekai sur des joueurs piégés dans un VRMMO risquant la mort réelle",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "FRIEREN",
+    "hint": "Manga sur une elfe mage parcourant le monde après la mort de ses compagnons",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SAMURAI",
+    "hint": "Guerrier de la noblesse japonaise suivant le bushido code d'honneur",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SAKURA",
+    "hint": "Fleur de cerisier symbole de la beauté éphémère dans la culture japonaise",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FANSUB",
+    "hint": "Sous-titrage non officiel d'anime réalisé bénévolement par des fans",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SIMULCAST",
+    "hint": "Diffusion d'un anime simultanément dans plusieurs pays au moment de la sortie",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SEIYUU",
+    "hint": "Acteur ou actrice de doublage japonais donnant vie aux personnages d'anime",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OPENING",
+    "hint": "Générique de début d'un anime souvent musical et animé avec soin",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ENDING",
+    "hint": "Générique de fin d'un anime accompagnant le dénouement d'un épisode",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "OAV",
+    "hint": "Épisode d'anime non issu du manga original rallongeant la série",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "CANON",
+    "hint": "Contenu officiel faisant partie intégrante de l'histoire d'une œuvre",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HENTAI",
+    "hint": "Genre adulte de l'animation japonaise à contenu sexuel explicite",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ECCHI",
+    "hint": "Genre d'anime au contenu suggestif léger sans être explicitement adulte",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SHOUJO",
+    "hint": "Genre manga ciblant les jeunes filles avec romance et émotions",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "TSUNDERE",
+    "hint": "Personnage alternant entre hostilité froide et affection chaude envers quelqu'un",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "HAREM",
+    "hint": "Genre anime avec un protagoniste entouré de nombreux prétendants",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "NAKAMA",
+    "hint": "Amis et compagnons de confiance partageant un lien profond dans l'anime",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FLASHBACK",
+    "hint": "Retour en arrière narratif montrant le passé d'un personnage",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DONKEYKONG",
+    "hint": "Jeu d'arcade original de Nintendo avec un gorille et des barils",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GRANTURISMO",
+    "hint": "Simulateur de course réaliste de Polyphony Digital sur PlayStation",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FORMULA",
+    "hint": "Série de jeux officiels de Formule 1 développés par Codemasters",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "SKATE",
+    "hint": "Jeu de skateboard de EA avec un système de contrôle basé sur les sticks",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "FIFA",
+    "hint": "Série de simulation de football la plus vendue au monde développée par EA",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "PES",
+    "hint": "Série de simulation de football de Konami concurrente de FIFA",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "NBA",
+    "hint": "Jeu de basketball officiel de la ligue NBA développé par Visual Concepts",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "NHL",
+    "hint": "Simulation de hockey sur glace officielle de la NHL par EA Sports",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "RAYMAN",
+    "hint": "Platformer de Ubisoft avec un héros sans bras ni jambes articulés",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "WATCHDOG",
+    "hint": "Jeu de hacking en monde ouvert de Ubisoft dans un Chicago connecté",
+    "category": "games",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "FARCRY",
+    "hint": "FPS de Ubisoft en monde ouvert avec des environnements et antagonistes variés",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ASSASSINDCREED",
+    "hint": "Série de Ubisoft sur une guerre secrète entre Assassins et Templiers",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CITIESSKYLINE",
+    "hint": "Jeu de construction de ville moderne successeur de SimCity",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "AGEOFEMPIRE",
+    "hint": "RTS de Microsoft sur l'histoire de la civilisation humaine à travers les âges",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "STARWARS",
+    "hint": "Franchise adapté en nombreux jeux video,ou le joueur incanre un jedi",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "MARVEL",
+    "hint": "Univers de super-héros adapté en nombreux jeux dont Spider-Man",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BATMAN",
+    "hint": "Super-héros DC adapté dans la série de jeux Arkham de RockSteady",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SUPERMAN",
+    "hint": "Super-héros DC connu pour ses très mauvaises adaptations en jeux vidéo",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "IRONMAN",
+    "hint": "Super-héros Marvel en armure technologique",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "AVENGERS",
+    "hint": "Équipe de super-héros Marvel",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DIGIMON",
+    "hint": "Franchise de monstres numériques concurrente de Pokémon des années 90",
+    "category": "gaming",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "YUGIOH",
+    "hint": "Jeu de cartes à collectionner basé sur le manga du méme nom",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SKYLANDERS",
+    "hint": "Jeu Nintendo mettant des figurines jouets interactives dans le jeu via NFC",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "AMIIBO",
+    "hint": "Figurine Nintendo interactives débloquant du contenu via NFC",
+    "category": "gaming",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LEGO",
+    "hint": "Jeux d'action aventure humoristiques basés sur des licences populaires",
+    "category": "gaming",
+    "difficulty": "facile"
+  },
+  {
+    "word": "DUNGEONDRAGON",
+    "hint": "Jeu de rôle papier fondateur du genre RPG créé par Gary Gygax",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "WARHAMMER",
+    "hint": "Univers de figurines de bataille adapté en nombreux jeux vidéo variés",
+    "category": "gaming",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ARCADE",
+    "hint": "Borne de jeu publique avec un écran une façade et des commandes dédiées",
+    "category": "console",
+    "difficulty": "normal"
+  },
+  {
+    "word": "DRAGONBALL",
+    "hint": "Manga de Toriyama sur les aventures de personnage et la quête des Dragon Balls",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "ONEPIECE",
+    "hint": "Manga de Oda le plus vendu de l'histoire sur des pirates",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "ATTACKONTITAN",
+    "hint": "Manga de Hajime Isayama sur l'humanité enfermée derrière des murs",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DEMONSLAYER",
+    "hint": "Manga de Koyoharu Gotouge sur un chasseur de démons qui protège sa sœur",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "MHA",
+    "hint": "Manga de Horikoshi sur une école de futurs super-héros dans un monde d'alter",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "FULLMETALALCHEMIST",
+    "hint": "Manga de Arakawa sur deux frères alchimistes cherchant la Pierre Philosophale",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DEATHNOTE",
+    "hint": "Manga de Ohba et Obata sur un personnage et son carnet à tuer",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "HUNTERXHUNTER",
+    "hint": "Manga de Togashi sur des chasseurs et un jeune garcon possedant du nen",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "FAIRYTAIL",
+    "hint": "Manga de Mashima sur une guilde de mages et ses aventures",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "BLEACH",
+    "hint": "Manga de Kubo Tite sur un personnage devenu Shinigami",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EVANGELION",
+    "hint": "Anime de Hideaki Anno sur des adolescents pilotant des géants mécaniques contre des anges",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "CODEGEASS",
+    "hint": "Anime sur Lelouch utilisant son pouvoir de Geass pour renverser Britannien",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "STEINSGATE",
+    "hint": "Anime de science-fiction sur un inventeur découvrant les voyages dans le temps",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "GURRENLAGAN",
+    "hint": "Anime de Trigger sur des humains combattant des robots depuis leur village souterrain",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "KILLAKILL",
+    "hint": "Anime de Trigger sur Ryuko cherchant le meurtrier de son père à Honnouji",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "SAILORMOON",
+    "hint": "Anime mahou shoujo de Naoko Takeuchi sur les guerrières Sailor combattant le mal",
+    "category": "geek",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "RIMURU",
+    "hint": "Protagoniste de moi quand je me réincarné en slime",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "AINZ",
+    "hint": "Sorcier squelette protagoniste d'Overlord règnant sur la Grande Tombe de Nazarick",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "SUBARU",
+    "hint": "Protagoniste de Re:Zero revivant sa mort sans pouvoir expliquer son don",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KIRITO",
+    "hint": "Joueur solitaire épée double protagoniste de Sword Art Online",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ASUNA",
+    "hint": "Guerrière éclair partenaire de Kirito dans Sword Art Online",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "KAZUMA",
+    "hint": "Protagoniste paresseux et avare de KonoSuba dans un autre monde",
+    "category": "geek",
+    "difficulty": "normal"
+  },
+  {
+    "word": "AQUA",
+    "hint": "Déesse inutile compagne de Kazuma dans KonoSuba",
+    "category": "geek",
+    "difficulty": "facile"
+  },
+  {
+    "word": "MEGUMIN",
+    "hint": "Mage explosive de la guilde de Kazuma dans KonoSuba obsédée par Explosion",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "DARKNESS",
+    "hint": "Chevalière masochiste membre de l'équipe de Kazuma dans KonoSuba",
+    "category": "geek",
+    "difficulty": "difficile"
+  },
+  {
+    "word": "AHRI",
+    "hint": "Combattante renarde utilisant des orbes spirituelles dans 2XKO",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "DARIUS",
+    "hint": "Guerrier noxien maniant une énorme hache dans 2XKO",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "EKKO",
+    "hint": "Jeune prodige capable de manipuler le temps dans 2XKO",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "YASUO",
+    "hint": "Samouraï du vent combattant avec un katana dans 2XKO",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "ILLAOI",
+    "hint": "Prêtresse du Kraken utilisant des tentacules dans 2XKO",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "BRAUM",
+    "hint": "Protecteur au gigantesque bouclier dans 2XKO",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "JINX",
+    "hint": "Tireuse chaotique experte en explosifs dans 2XKO",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "TRACER",
+    "hint": "Héroïne capable de remonter le temps dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "GENJI",
+    "hint": "Ninja cybernétique maniant un katana dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "HANZO",
+    "hint": "Archer expert du clan Shimada dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "REAPER",
+    "hint": "Personnage sombre utilisant deux fusils à pompe dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "SOMBRA",
+    "hint": "Hackeuse capable d'invisibilité dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "PHARAH",
+    "hint": "Soldate volante utilisant un lance roquettes dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MERCY",
+    "hint": "Médecin utilisant un bâton de soin dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "LUCIO",
+    "hint": "Support musical boostant ses alliés dans Overwatch",
+    "category": "games",
+    "difficulty": "normal"
+  },
+  {
+    "word": "MEI",
+    "hint": "Scientifique manipulant la glace dans Overwatch",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "WIDOWMAKER",
+    "hint": "Sniper redoutable dans Overwatch",
+    "category": "games",
+    "difficulty": "extreme"
+  },
+  {
+    "word": "DVA",
+    "hint": "Pilote de mécha coréenne dans Overwatch",
+    "category": "games",
+    "difficulty": "facile"
+  },
+  {
+    "word": "WINSTON",
+    "hint": "Gorille scientifique combattant avec un canon Tesla dans Overwatch",
+    "category": "games",
+    "difficulty": "difficile"
+  }
+]
